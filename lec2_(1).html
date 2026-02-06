@@ -6,8 +6,10 @@
     <title>Bulb</title>
 </head>
 <body>
-    <img id="bulb" src="off.jpeg">
-    <button type="button" onclick='Document.getElementById("bulb").src="images/off.jpeg"'>on</button>
-    <button type="button" onclick='Document.getElementById("bulb").src="images/on.jpeg"'>on</button>
+    <center>
+        <button type="button" onclick='document.getElementById("bulb").src="images/on.jpeg"' style="width: 150px; height:auto; font-size: 50px;">ON</button>
+        <img id="bulb" src="images/off.jpeg" style="width:400px; height:500px; padding: 50px";>
+        <button type="button" onclick='document.getElementById("bulb").src="images/off.jpeg"' style="width: 150px; height:auto; font-size: 50px;">OFF</button>
+    </center>
 </body>
 </html>
