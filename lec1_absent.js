@@ -34,8 +34,8 @@ console.count("click");
 console.error("0")
 console.warn("1");
 
-let students={ name:"Riddhima", age:19, course:"CSE"};
-console.table(students);
+let students1={ name:"Riddhima", age:19, course:"CSE"};
+console.table(students1);
 console.table(["ABC","XYZ"]);
 console.table([1,2,3],[4,5,6]);
 
@@ -56,3 +56,4 @@ console.count("click");
 console.count("click");
 
 //console.dir(document.body);
+
